@@ -194,3 +194,13 @@
   opacity: 1;
   transform: translateY(-50%) translateX(-4px);
 }
+
+@media (max-width: 640px) {
+  .page-header { align-items: flex-start; flex-direction: column; gap: 1rem; padding: .5rem 0 1rem; }
+  .title { font-size: 1.4rem; }
+  .subtitle { line-height: 1.45; }
+  .header-actions, .header-actions .p-button { width: 100%; }
+  .esg-panel { padding: .5rem !important; border-radius: 12px; }
+  .p-datatable .p-datatable-thead > tr > th, .p-datatable .p-datatable-tbody > tr > td { padding: .75rem .65rem; white-space: nowrap; }
+  .hint-row::after { display: none; }
+}

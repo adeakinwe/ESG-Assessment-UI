@@ -13,20 +13,22 @@ import { AppMenuComponent } from "./app.menu.component";
     AppMenuComponent
   ],
   template: `
-    <div class="flex h-screen">
+    <div class="app-shell">
       <app-menu *ngIf="authService.isAuthenticated()"></app-menu>
-      <div class="content flex-1 p-4 overflow-auto" [class.full-width]="!authService.isAuthenticated()">
+      <main class="app-content" [class.full-width]="!authService.isAuthenticated()">
         <router-outlet></router-outlet>
-      </div>
+      </main>
     </div>
   `,
   styles: [`
-    .flex { display: flex; }
-    .flex-1 { flex: 1; }
-    .p-4 { padding: 1rem; }
-    .h-screen { height: 100vh; }
-    .overflow-auto { overflow: auto; }
-    .full-width { margin-left: 0; }
+    .app-shell { display: flex; min-height: 100dvh; background: #f6fdf7; }
+    .app-content { flex: 1 1 auto; min-width: 0; padding: 1rem; overflow: auto; }
+    .app-content.full-width { padding: 0; }
+    @media (max-width: 768px) {
+      .app-shell { display: block; }
+      .app-content { padding: 0.75rem; overflow: visible; }
+      .app-content.full-width { padding: 0; }
+    }
   `]
 })
 export class AppComponent {

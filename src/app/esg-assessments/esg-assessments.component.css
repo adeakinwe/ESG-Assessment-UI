@@ -890,3 +890,32 @@
   background: linear-gradient(135deg, #d4efdf, #ffffff);
   box-shadow: 0 6px 18px rgba(30, 132, 73, 0.15);
 }
+
+@media (max-width: 768px) {
+  .esg-header { padding: .9rem 1rem; }
+  .esg-header h2 { font-size: 1.25rem; }
+  .progress-wrapper { top: 0; padding: .5rem 1rem; }
+  .esg-container { padding: 1rem; gap: 1rem; }
+  .esg-card { padding: .85rem; }
+  .esg-card-header, .summary-header-bar, .final-ai-header, .ml-signal-header { align-items: flex-start; flex-direction: column; gap: .65rem; }
+  .esg-summary, .final-ai-recommendation, .ml-signal-card, .esg-explainability { margin: 1rem; padding: 1.25rem; }
+  .locked-banner { margin: 1rem; }
+  .accordion-header.green { align-items: flex-start; flex-wrap: wrap; gap: .45rem; }
+  .accordion-header.green .subtitle { width: 100%; margin-left: 2rem; }
+  .esg-submit-bar { padding: .75rem 1rem; position: sticky; }
+  .submit-actions { width: 100%; flex-wrap: wrap; gap: .6rem; }
+  .submit-actions .p-button { flex: 1 1 180px; justify-content: center; }
+  .explainability-grid { grid-template-columns: 1fr; gap: 1rem; }
+}
+
+@media (max-width: 480px) {
+  .esg-meta { display: grid; grid-template-columns: auto 1fr; gap: .35rem .65rem; }
+  .esg-meta .meta-value { overflow-wrap: anywhere; }
+  :host ::ng-deep .p-selectbutton { display: flex; flex-wrap: wrap; width: 100%; }
+  :host ::ng-deep .p-selectbutton .p-button { flex: 1 1 100%; padding: .6rem .75rem; }
+  .summary-overview { gap: 1rem; }
+  .metrics-box { gap: .75rem; }
+  .metric-col h2 { font-size: 1.7rem; }
+  .assessment-comment-card { margin-top: 1rem; padding: 1rem; }
+  .submit-actions .p-button { flex-basis: 100%; }
+}

@@ -626,8 +626,13 @@ form {
   }
 
   .login-card ::ng-deep .p-card-body {
-    padding: 1.5rem 1rem;
+    padding: 0;
   }
+
+  .login-card ::ng-deep .p-card-header,
+  .login-card ::ng-deep .p-card-footer { padding: 1.25rem 1rem; }
+
+  .login-grid { padding: 1.25rem 1rem; gap: 1.25rem; }
 
   .login-card h2 {
     font-size: 1.5rem;
@@ -640,6 +645,10 @@ form {
   .hero-stats {
     flex-direction: column;
   }
+
+  .hero-stats div { min-width: 0; }
+
+  .login-card ::ng-deep .p-button { width: 100%; justify-content: center; }
 
   .login-container::before,
   .login-container::after {
@@ -656,5 +665,9 @@ form {
     width: 60px;
     height: 60px;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 

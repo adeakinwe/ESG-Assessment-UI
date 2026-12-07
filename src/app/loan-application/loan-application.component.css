@@ -23,7 +23,7 @@
 
 /* Card */
 .loan-card.fancy-card {
-    width: 750px;
+    width: min(750px, calc(100% - 2rem));
     margin: 40px auto;
     border-radius: 18px !important;
     background: #ffffff;
@@ -118,4 +118,14 @@ textarea.green-input {
 .fancy-submit:hover {
     background: #0c6a32 !important;
     box-shadow: 0 5px 12px rgba(14, 124, 58, 0.35);
+}
+
+@media (max-width: 640px) {
+    .loan-page { padding-bottom: 1.5rem; }
+    .loan-header { padding: .9rem 1rem; }
+    .loan-header h2 { font-size: 1.25rem; }
+    .loan-card.fancy-card { width: calc(100% - 1rem); margin: 1rem auto; padding: 0 1rem 1rem; }
+    .loan-form { grid-template-columns: 1fr; gap: 1rem; }
+    .form-group.full-width, .fancy-submit { grid-column: auto; }
+    :host ::ng-deep .p-autocomplete, :host ::ng-deep .p-autocomplete-input { width: 100%; }
 }

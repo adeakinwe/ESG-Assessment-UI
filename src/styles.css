@@ -21,3 +21,9 @@
   font-weight: 600;
   border-radius: 20px;
 }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-width: 320px; overflow-x: hidden; }
+button, input, textarea, select { font: inherit; }
+img, svg { max-width: 100%; }

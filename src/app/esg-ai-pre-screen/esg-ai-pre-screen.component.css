@@ -188,3 +188,19 @@
 .goback-btn:hover {
   background: #e8f8ec !important;
 }
+
+@media (max-width: 768px) {
+  .pre-screen-container { padding: 1rem; min-height: auto; }
+  .pre-screen-header { align-items: stretch; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.25rem; }
+  .pre-screen-header > div { flex: 1 0 100%; }
+  .pre-screen-header h2 { font-size: 1.35rem; }
+  .proceed-btn { flex: 1 1 190px; justify-content: center; }
+  .pre-screen-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .card, .explainability-card { padding: 1.25rem; border-radius: 14px; }
+}
+
+@media (max-width: 420px) {
+  .pre-screen-header .proceed-btn { flex-basis: 100%; }
+  .ai-header, .detail-row { align-items: flex-start; gap: .5rem; }
+  .detail-row strong { text-align: right; overflow-wrap: anywhere; }
+}
